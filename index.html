@@ -151,6 +151,12 @@ h2{margin:0;font-weight:500;font-size:clamp(2.2rem,4.6vw,4rem);letter-spacing:-.
 .vbody.certview{background:#0A0A09;padding:20px;display:flex;flex-direction:column;align-items:center;gap:20px}
 .certview img{display:block;width:100%;max-width:1000px;height:auto;border-radius:12px;background:#fff}
 .certmeta{width:100%;max-width:1000px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;color:var(--soft);font-size:15px}
+@media (max-width:900px){
+  .cert{display:grid;grid-template-columns:1fr auto;column-gap:16px;row-gap:4px;align-items:center}
+  .cert strong,.cert span{grid-column:1;flex:none;min-width:0}
+  .certs .cert .d{text-align:left;min-width:0}
+  .cert.link .view{grid-column:2;grid-row:1 / span 3;align-self:center;text-align:right;min-width:0;white-space:nowrap}
+}
 .cert .ongoing{color:var(--accent)!important}
 .cert .d{font-family:var(--mono);font-size:13px;color:var(--muted);min-width:70px;text-align:right}
 
